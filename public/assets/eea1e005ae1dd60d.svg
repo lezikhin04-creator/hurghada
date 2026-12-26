@@ -1,0 +1,20 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24" height="234" viewBox="0 0 24 234" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Sliders tabs">
+<g id="Group 40">
+<path id="Ellipse 51" d="M18.8778 21.2166C16.699 22.8425 14.0146 23.644 11.301 23.4787C8.58745 23.3135 6.02014 22.1923 4.05471 20.314C2.08928 18.4357 0.852822 15.9218 0.564762 13.2185C0.276701 10.5152 0.955665 7.79727 2.48117 5.547C4.00667 3.29672 6.28005 1.65966 8.89789 0.926311C11.5157 0.192962 14.3087 0.410755 16.7812 1.54104C19.2538 2.67133 21.2459 4.64101 22.4041 7.10055C23.5624 9.5601 23.8118 12.3504 23.1082 14.9764" stroke-linecap="round" stroke="white"/>
+<circle id="Ellipse 52" cx="12" cy="12" r="5" fill="#FF703E"/>
+</g>
+<path id="Vector 4" d="M12 34L12 74" stroke-linecap="round" stroke="#C2C2C2"/>
+<g id="Group 41">
+<circle id="Ellipse 52_2" cx="12" cy="89" r="5" fill="white"/>
+</g>
+<path id="Vector 5" d="M12 104L12 144" stroke-linecap="round" stroke="#C2C2C2"/>
+<g id="Group 42">
+<circle id="Ellipse 52_3" cx="12" cy="159" r="5" fill="white"/>
+</g>
+<path id="Vector 6" d="M12 174L12 214" stroke-linecap="round" stroke="#C2C2C2"/>
+<g id="Group 43">
+<circle id="Ellipse 52_4" cx="12" cy="229" r="5" fill="white"/>
+</g>
+</g>
+</svg>

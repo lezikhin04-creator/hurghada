@@ -1,0 +1,21 @@
+{
+  "name": "hurghada",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/montserrat": "^5",
+    "@fontsource-variable/oswald": "^5",
+    "react": "^19",
+    "react-dom": "^19",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6",
+    "vite": "^8"
+  }
+}

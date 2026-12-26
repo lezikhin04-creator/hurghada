@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="68" height="68" viewBox="0 0 68 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 38">
+<foreignObject x="-2.66667" y="-2.66667" width="73.3333" height="73.3333"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(1.33px);clip-path:url(#bgblur_0_0_84_clip_path);height:100%;width:100%"></div></foreignObject><circle id="Ellipse 49" data-figma-bg-blur-radius="2.66667" cx="34" cy="34" r="32.5" fill="#F5F5F5" fill-opacity="0.2" stroke-width="3" stroke="white"/>
+<path id="Polygon 2" d="M46.7282 32.1901C48.2597 32.9106 48.2597 35.0891 46.7282 35.8096L27.6078 44.8045C26.2813 45.4285 24.7564 44.4606 24.7564 42.9947L24.7564 25.005C24.7564 23.539 26.2813 22.5712 27.6078 23.1952L46.7282 32.1901Z" fill="#FF703E"/>
+</g>
+<defs>
+<clipPath id="bgblur_0_0_84_clip_path" transform="translate(2.66667 2.66667)"><circle cx="34" cy="34" r="32.5"/>
+</clipPath></defs>
+</svg>

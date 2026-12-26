@@ -2,6 +2,8 @@
 
 An English-language city guide with searchable listings and a demo excursion booking flow.
 
+[Live demo](https://lezikhin04-creator.github.io/hurghada/)
+
 ## Features
 
 - Explore excursions, restaurants, news, nightlife, things to do, real estate, and jobs.

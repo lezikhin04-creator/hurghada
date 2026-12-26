@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
-import { BrowserRouter, Link, NavLink, Route, Routes, useLocation } from 'react-router-dom';
+import { BrowserRouter, Link, NavLink, Route, Routes, useHref, useLocation } from 'react-router-dom';
 import '@fontsource-variable/montserrat';
 import '@fontsource-variable/oswald';
 import { groups, hero, jobs, properties, stories } from './content.js';
@@ -164,6 +164,7 @@ function Footer({ open }) {
 
 function Dialog({ dialog, panel, close }) {
   const [copied,setCopied] = useState(false);
+  const shareHref = useHref(panel?.href || (panel?.item ? '/#' + panel.item.id : '/'));
   useEffect(() => setCopied(false), [panel]);
   return <dialog className="overlay" ref={dialog} aria-labelledby="overlay-title" onClick={event => { if (event.target === event.currentTarget) close(); }}>
     {panel && <div className="overlay__body">
@@ -173,7 +174,7 @@ function Dialog({ dialog, panel, close }) {
       {panel.kind === 'info' && <p>This page is coming in a later release.</p>}
       {panel.kind === 'contact' && <p><a href="mailto:info@hurghada.com">info@hurghada.com</a></p>}
       {panel.kind === 'share' && <button className="outline-button" type="button" onClick={async () => {
-        const link = new URL(panel.href || ('/#' + panel.item.id),location.origin);
+        const link = new URL(shareHref, location.origin);
         try { await navigator.clipboard.writeText(link.href); setCopied(true); }
         catch { setCopied(false); window.prompt('Copy link',link.href); }
       }}>{copied ? 'Copied' : 'Copy link'}</button>}
@@ -243,5 +244,5 @@ function App() {
   </div>;
 }
 
-createRoot(document.getElementById('root')).render(<BrowserRouter><AccountProvider><App /></AccountProvider></BrowserRouter>);
+createRoot(document.getElementById('root')).render(<BrowserRouter basename={import.meta.env.BASE_URL}><AccountProvider><App /></AccountProvider></BrowserRouter>);
 

@@ -2,7 +2,9 @@
 
 An English-language city guide with searchable listings and a demo excursion booking flow.
 
-[Live demo](https://lezikhin04-creator.github.io/hurghada/)
+[**Live demo**](https://lezikhin04-creator.github.io/hurghada/) · [Portfolio](https://lezikhin04-creator.github.io/ai-portfolio/)
+
+[![Hurghada](docs/preview.jpg)](https://lezikhin04-creator.github.io/hurghada/)
 
 ## Features
 
